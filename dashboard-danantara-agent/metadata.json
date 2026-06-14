@@ -1,0 +1,6 @@
+{
+  "name": "DANANTARA ECARE Dashboard",
+  "description": "Dashboard input data penilaian dan performa layanan DANANTARA ECARE yang diintegrasikan langsung dengan Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

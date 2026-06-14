@@ -1,0 +1,86 @@
+{
+  "entities": {
+    "evaluation": {
+      "title": "Evaluation",
+      "description": "An evaluation of agent service performance",
+      "type": "object",
+      "properties": {
+        "no": {
+          "type": "integer"
+        },
+        "tglPenilaian": {
+          "type": "string"
+        },
+        "tglInteraksi": {
+          "type": "string"
+        },
+        "namaPenilai": {
+          "type": "string"
+        },
+        "posisiPenilai": {
+          "type": "string"
+        },
+        "namaAgent": {
+          "type": "string"
+        },
+        "nik": {
+          "type": "string"
+        },
+        "site": {
+          "type": "string"
+        },
+        "chanelSample": {
+          "type": "string"
+        },
+        "namaPelangan": {
+          "type": "string"
+        },
+        "custId": {
+          "type": "string"
+        },
+        "msisdn": {
+          "type": "string"
+        },
+        "kategoriProduk": {
+          "type": "string"
+        },
+        "pertanyaan": {
+          "type": "string"
+        },
+        "jawaban": {
+          "type": "string"
+        },
+        "materiTapping": {
+          "type": "string"
+        },
+        "jenisInteraksi": {
+          "type": "string"
+        },
+        "tahapanInteraksi": {
+          "type": "string"
+        },
+        "score": {
+          "type": "integer"
+        },
+        "rekomendasi": {
+          "type": "string"
+        },
+        "levelingAgent": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "no",
+        "tglPenilaian",
+        "namaAgent",
+        "nik"
+      ]
+    }
+  },
+  "firestore": {
+    "/evaluations/{evaluationId}": {
+      "schema": "evaluation",
+      "description": "Store live evaluations synced by Ecare users online"
+    }
+  }
+}
